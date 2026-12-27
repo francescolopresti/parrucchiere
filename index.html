@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Il Pettine, parrucchiere: prenota online</title>
+<meta name="description" content="Taglio, piega, colore e trattamenti. Scegli il servizio, guarda gli orari liberi e prenota online.">
+<meta name="theme-color" content="#0b5f96">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="testa">
+  <a class="marchio" href="./" data-nome>Il Pettine</a>
+  <nav aria-label="Principale"><a href="#orari">Orari</a><a href="#prenota">Prenota</a></nav>
+</header>
+
+<main>
+  <section class="apertura">
+    <h1>Trova un buco in agenda e siediti in poltrona</h1>
+    <div class="apertura-lato">
+      <p>Taglio, piega, colore e trattamenti. Vedi subito gli orari liberi e prenoti in un minuto.</p>
+      <a class="bottone chiaro" href="#prenota">Prenota</a>
+    </div>
+    <figure class="pettine">
+      <div class="dorso" id="ore" aria-hidden="true"></div>
+      <div class="denti" id="denti" aria-hidden="true"></div>
+      <figcaption id="pettine-testo" aria-live="polite">Ogni dente è un pezzo della nostra giornata.</figcaption>
+    </figure>
+  </section>
+
+  <section class="annulla" id="annulla" hidden tabindex="-1"></section>
+
+  <section class="prenota" id="prenota" aria-labelledby="t-prenota">
+    <h2 id="t-prenota">Prenota</h2>
+
+    <div class="passo" id="passo-servizio">
+      <h3>1. Il servizio</h3>
+      <div class="listino" id="listino"></div>
+    </div>
+
+    <div class="passo" id="passo-ora">
+      <h3>2. Il giorno e l'ora</h3>
+      <div class="corpo">
+        <p class="nota" id="ora-nota">Scegli prima un servizio: ti mostriamo gli orari in cui ci sta.</p>
+        <div id="agenda" hidden>
+          <div class="settimana-testa">
+            <button type="button" id="prima" aria-label="Settimana precedente">‹</button>
+            <p id="settimana-nome" aria-live="polite"></p>
+            <button type="button" id="dopo" aria-label="Settimana successiva">›</button>
+          </div>
+          <div class="giorni" id="giorni" role="group" aria-label="Giorno"></div>
+          <div class="tabella" id="tabella" role="group" aria-label="Ora di inizio"></div>
+          <p class="legenda"><span class="libero"></span>Libero <span class="preso"></span>Non disponibile</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="passo" id="passo-dati">
+      <h3>3. I tuoi dati</h3>
+      <form id="modulo" class="corpo" novalidate>
+        <label>Nome e cognome<input name="nome" autocomplete="name" maxlength="60" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="aiuto-email"><small id="aiuto-email">Qui arrivano la conferma e il promemoria.</small></label>
+        <label>Telefono (facoltativo)<input name="telefono" type="tel" autocomplete="tel" maxlength="25"></label>
+        <label>Note (facoltative)<textarea name="note" rows="2" maxlength="300"></textarea></label>
+        <label class="trappola" aria-hidden="true">Sito web<input name="sitoWeb" tabindex="-1" autocomplete="off"></label>
+        <details><summary>Come usiamo i tuoi dati</summary><p>Nome, contatti e note servono solo a gestire l'appuntamento. Restano nel calendario Google del salone e puoi chiederci di cancellarli quando vuoi.</p></details>
+        <p class="riepilogo" id="riepilogo" aria-live="polite"></p>
+        <p class="errore" id="errore" role="alert"></p>
+        <button class="bottone" id="conferma">Conferma la prenotazione</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="fatto" id="fatto" hidden tabindex="-1"></section>
+</main>
+
+<footer id="orari">
+  <h2>Orari</h2>
+  <dl id="orari-lista"></dl>
+  <p id="contatti"></p>
+</footer>
+<noscript>Per prenotare serve JavaScript attivo nel browser.</noscript>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
