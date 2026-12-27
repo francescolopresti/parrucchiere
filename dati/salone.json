@@ -1,0 +1,26 @@
+{
+  "nome": "Il Pettine",
+  "sito": "https://francescolopresti.github.io/parrucchiere/",
+  "indirizzo": "",
+  "telefono": "",
+  "giorniApertura": [2, 3, 4, 5, 6],
+  "orari": [["09:00", "13:00"], ["14:30", "19:00"]],
+  "passoMinuti": 10,
+  "preavvisoMinuti": 60,
+  "giorniPrenotabili": 45,
+  "servizi": [
+    { "id": "taglio-uomo", "gruppo": "Uomo", "nome": "Taglio semplice", "minuti": 20, "prezzo": 12 },
+    { "id": "taglio-bimbo", "gruppo": "Uomo", "nome": "Taglio bambino", "minuti": 20, "prezzo": 10 },
+    { "id": "barba", "gruppo": "Uomo", "nome": "Barba", "minuti": 20, "prezzo": 10 },
+    { "id": "sfumatura", "gruppo": "Uomo", "nome": "Sfumatura e shampoo", "minuti": 30, "prezzo": 18 },
+    { "id": "taglio-barba", "gruppo": "Uomo", "nome": "Taglio e barba", "minuti": 40, "prezzo": 20 },
+    { "id": "piega", "gruppo": "Donna", "nome": "Shampoo e piega", "minuti": 30, "prezzo": 18 },
+    { "id": "taglio-piega", "gruppo": "Donna", "nome": "Taglio e piega", "minuti": 60, "prezzo": 35 },
+    { "id": "raccolto", "gruppo": "Donna", "nome": "Acconciatura per cerimonia", "minuti": 60, "prezzo": 50 },
+    { "id": "tonalizzante", "gruppo": "Colore e trattamenti", "nome": "Tonalizzante e piega", "minuti": 60, "prezzo": 38 },
+    { "id": "ricostruzione", "gruppo": "Colore e trattamenti", "nome": "Trattamento ristrutturante", "minuti": 40, "prezzo": 25 },
+    { "id": "ricrescita", "gruppo": "Colore e trattamenti", "nome": "Colore ricrescita e piega", "minuti": 80, "prezzo": 45 },
+    { "id": "schiariture", "gruppo": "Colore e trattamenti", "nome": "Schiariture e piega", "minuti": 90, "prezzo": 75 },
+    { "id": "cheratina", "gruppo": "Colore e trattamenti", "nome": "Lisciante alla cheratina", "minuti": 90, "prezzo": 80 }
+  ]
+}
